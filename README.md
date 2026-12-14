@@ -9,8 +9,5 @@ I am a passionate developer who enjoys building useful, reliable, and user-frien
 My Skills                                    
 [JavaScript] [Python] [React] [Node.js]
 
-Currently Learning                        
-TypeScript • Next.js • Docker  
-
 Contact
 - [Email](mailto:your-kavinprasanth0696@gmail.com)
